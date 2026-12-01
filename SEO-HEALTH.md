@@ -165,7 +165,10 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
    - `2024/10/cetak-buku-umroh-panduan-manasik-haji.html` → difokuskan ke `cetak buku umroh Jakarta Timur`; marker `REFRESH-20261130` tetap dipertahankan.
    
    Ketiganya memakai marker `OPTIMIZE-20261201`, deskripsi penelusuran **143–150 karakter**, 4 FAQ, CTA `wa.me/6281213053872`, NAP lengkap, internal link HTTPS, dan hanya 4 harga final yang diizinkan. Tidak ada testimoni, rating, atau harga scan.
-4. **Verifikasi live 1 Des: 3/3 berhasil.** Judul berubah sesuai target, deskripsi 140–160 karakter, exact phrase hadir di badan artikel, CTA WA aktif, 0 `Rp250`, 0 klaim ulasan. Tema Blogger masih menyisipkan meta produk warisan (`itemprop='priceCurrency'`, `.gambar-produk`) di luar konten yang disimpan — itu bawaan template, bukan badan artikel, dan perlu dibersihkan terpisah bila ingin hilang dari HTML.
+4. **Verifikasi live 1 Des: 3/3 berhasil.** Judul berubah sesuai target, deskripsi 140–160 karakter, exact phrase hadir di badan artikel, CTA WA aktif, 0 `Rp250`, 0 klaim ulasan.
+5. **Request indexing GSC: 3/3 berhasil.** Ketiga URL kanonik yang diubah mendapat status *Pengindeksan diminta*. Total kumulatif menjadi **37 URL** (34 sebelumnya + 3 hari ini); 34 URL lama tidak diulang. Data coverage/performa GSC masih lag, jadi evaluasi dilakukan 2–3 hari lagi.
+6. **Tema Blogger dibersihkan dari markup warisan.** Blok meta `keywords`, `schemaMarkupProduk` (`Product` + `AggregateRating` + `Review`), dan `schemaMarkupOffers` (`Offer`) beserta 2 pemanggilnya dihapus lewat editor XML Blogger; cadangan lokal `blogger-theme-fixed.xml` ikut dibersihkan. Verifikasi live: `0 name='keywords'`, `0 schema.org/Product`, `0 schema.org/Offer`, `0 aggregateRating`, `0 review`, `0 itemprop='priceCurrency'`. BreadcrumbList dan JSON-LD `BlogPosting` tetap ada.
+7. **Health check terakhir 1 Des 06.44 WIB: 0 masalah.** 5/5 URL inti `200`, sitemap 127 URL, 126/126 artikel sehat, 42 gambar ber-alt, 29 tautan WA, 51 tautan blog, tanpa meta keywords di landing. Laporan: `seo-reports/seo-check-20261201-0651.txt`.
 
 ## Catatan penting
 
