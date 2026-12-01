@@ -7,8 +7,8 @@ Audit terakhir: **30 November 2026** · Property GSC: `sc-domain:dicetaksaja.id`
 | Aspek | Status | Catatan |
 |---|---|---|
 | Indexing landing page | ✅ | URL Inspection: "URL ada di Google" + "Halaman diindeks" |
-| Sitemap | ⚠️ | 36 URL live; versi lokal 30 Nov sudah 127 URL, menunggu commit + kirim ulang GSC |
-| Semua URL sitemap | ✅ | 35/35 artikel baru sehat; 91 artikel lama masuk sitemap lokal 30 Nov, belum diverifikasi live |
+| Sitemap | ✅ | 127 URL live; GSC status Sukses, 127 halaman ditemukan, dikirim ulang 1 Des 2026 |
+| Semua URL sitemap | ✅ | 126/126 artikel sehat (health check 1 Des 2026) |
 | Schema landing | ✅ | LocalBusiness + WebSite + FAQPage, tanpa keywords meta |
 | Schema 30 artikel | ✅ | Semua `BlogPosting`, rating/review palsu sudah dihapus (24 Nov) |
 | Judul artikel | ✅ | 2 artikel "[Tanpa judul]" sudah diperbaiki (24 Nov) |
@@ -149,10 +149,11 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
    - `2023/05/tempat-jilid-hard-cover-skripsi-murah.html`
    
    Verifikasi live per `post-body`: **10/10** punya CTA WA + marker refresh; **0** domain lama, **0** klaim ulasan, **0** harga di luar empat harga final. Satu karakter asing yang terselip di artikel kop surat sudah diperbaiki.
-4. **Request indexing 4 URL berhasil 30 Nov** dan dikonfirmasi GSC masuk antrean crawl prioritas: `cetak-buku-umroh-panduan-manasik-haji.html`, `cetak-kalender-murah-hasil-terbaik.html`, `cetak-nota-kwitansi-surat-jalan-kertas.html`, `jasa-cetak-brosur-flyer-murah-online-24.html`. Total kumulatif menjadi **27 URL**. `jasa-cetak-kop-surat-murah-online-24.html` **tertunda karena kuota harian GSC terlampaui** — lanjut 1 Desember, jangan diulang hari ini.
+4. **Request indexing 4 URL berhasil 30 Nov** dan dikonfirmasi GSC masuk antrean crawl prioritas: `cetak-buku-umroh-panduan-manasik-haji.html`, `cetak-kalender-murah-hasil-terbaik.html`, `cetak-nota-kwitansi-surat-jalan-kertas.html`, `jasa-cetak-brosur-flyer-murah-online-24.html`. `jasa-cetak-kop-surat-murah-online-24.html` sempat tertunda karena kuota harian GSC terlampaui, lalu **berhasil dikirim 1 Des** bersama 6 URL lain: `jasa-scan-dokumen-murah-cepat-jakarta.html`, `harga-cetak-buku-novel-custom-pada.html`, `cetak-buku-yasin-murah-jakarta-pesan-di.html`, `percetakan-dan-digital-printing-solusi.html`, `jasa-cetak-amplop-folio-putih-di.html`, dan `tempat-jilid-hard-cover-skripsi-murah.html`. Semuanya dikonfirmasi "Pengindeksan diminta". Total kumulatif: **34 URL** (23 pada 25–27 Nov + 4 pada 30 Nov + 7 pada 1 Des).
 5. **GSC masih menampilkan data 27 Nov** (lag ±3 hari): **37 halaman terindeks**, **239 tidak diindeks**. Alasan: kanonis tepat 78, pengalihan 32, duplikat tanpa kanonis 22, diblokir robots.txt 7, kesalahan pengalihan 5, 404 sebanyak 5, *di-crawl - saat ini tidak diindeks* 90, *ditemukan* 0. Performance 21–27 Nov: **0 klik, 57 tayangan, CTR 0%, posisi rata-rata 30,2**, 17 kueri semuanya tanpa klik. Drilldown *Di-crawl* berisi 90 entri / 72 URL unik dengan crawl 21–29 Nov. Evaluasi hasil refresh dilakukan 2–3 hari lagi.
-6. **Gap sitemap ditemukan dan diperbaiki secara lokal.** Sitemap lama hanya 36 URL (root + 35 artikel baru), sehingga 91 artikel lama yang di-refresh tidak pernah dikirim lewat sitemap. `sitemap.xml` sekarang berisi **127 URL unik**: root + 35 artikel baru + 91 artikel lama. `lastmod` artikel lama: **2026-11-27** untuk 81 artikel dan **2026-11-30** untuk 10 artikel yang ditulis ulang hari ini. **Masih lokal** sampai di-commit; setelah live, sitemap harus dikirim ulang di GSC.
-7. **Health check ulang 10.28 WIB: 0 masalah**, tetapi GSC masih melihat sitemap lama 36 URL karena perubahan lokal belum di-commit. Laporan: `seo-reports/seo-check-20261130-1030.txt`.
+6. **Gap sitemap ditemukan dan diperbaiki.** Sitemap lama hanya 36 URL (root + 35 artikel baru), sehingga 91 artikel lama yang di-refresh tidak pernah dikirim lewat sitemap. `sitemap.xml` sekarang berisi **127 URL unik**: root + 35 artikel baru + 91 artikel lama. `lastmod` artikel lama: **2026-11-27** untuk 81 artikel dan **2026-11-30** untuk 10 artikel yang ditulis ulang. Commit `593ed4e` membuat sitemap live; GSC dikirimi ulang 1 Des 2026 dan menampilkan **Sukses, 127 halaman ditemukan** (terkirim & terakhir dibaca 1 Des 2026).
+7. **Health check final 1 Des 2026: 0 masalah.** 5/5 URL inti `200`, **sitemap 127 URL**, **126/126 artikel sehat**, 42 gambar ber-alt, 29 tautan WA, 49 tautan blog, tanpa meta keywords. Laporan: `seo-reports/seo-check-20261201-0542.txt`.
+8. **Commit dan build selesai.** `593ed4e` (sitemap 127 URL + SEO-HEALTH) dan `04243be` (2 laporan 30 Nov); GitHub Pages build **#97 completed successfully**. Build #96 dibatalkan karena digantikan commit berikutnya. Pantau GSC 2–3 hari lagi untuk melihat apakah 90 entri *Di-crawl* turun dan tayangan naik dari 57.
 
 ## Catatan penting
 
