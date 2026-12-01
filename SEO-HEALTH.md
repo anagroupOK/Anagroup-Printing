@@ -1,6 +1,6 @@
 # SEO Health Check — dicetaksaja.id
 
-Audit terakhir: **30 November 2026** · Property GSC: `sc-domain:dicetaksaja.id`
+Audit terakhir: **1 Desember 2026** · Property GSC: `sc-domain:dicetaksaja.id`
 
 ## Ringkasan eksekutif
 
@@ -13,7 +13,7 @@ Audit terakhir: **30 November 2026** · Property GSC: `sc-domain:dicetaksaja.id`
 | Schema 30 artikel | ✅ | Semua `BlogPosting`, rating/review palsu sudah dihapus (24 Nov) |
 | Judul artikel | ✅ | 2 artikel "[Tanpa judul]" sudah diperbaiki (24 Nov) |
 | Posisi brand query | ✅ | `dicetaksaja.id` = hasil organik #1 untuk "DicetakSaja Rawamangun" |
-| Posisi keyword lokal | ⚠️ | Tidak masuk halaman 1 untuk "percetakan rawamangun jakarta timur" |
+| Posisi keyword lokal | ⚠️ | Fokus baru: `percetakan rawamangun 24 jam` (utama), `fotocopy dan print 24 jam jakarta timur` (quick win, posisi GSC 20), `cetak buku umroh jakarta timur` (konversi) |
 | Google Business Profile | ✅ | Kedua listing Anagroup memakai `https://dicetaksaja.id/` (terverifikasi live 26 Nov) |
 | Konsistensi NAP | ⚠️ | Alamat schema beda dengan GBP — sudah diselaraskan 24 Nov |
 | Cross-link antar domain | ✅ | `www.anagroup.id ⇄ dicetaksaja.id ⇄ print.anagroup.id` sudah live (25 Nov); `www.anagroup.id` juga menaut ke `print.anagroup.id` |
@@ -154,6 +154,18 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 6. **Gap sitemap ditemukan dan diperbaiki.** Sitemap lama hanya 36 URL (root + 35 artikel baru), sehingga 91 artikel lama yang di-refresh tidak pernah dikirim lewat sitemap. `sitemap.xml` sekarang berisi **127 URL unik**: root + 35 artikel baru + 91 artikel lama. `lastmod` artikel lama: **2026-11-27** untuk 81 artikel dan **2026-11-30** untuk 10 artikel yang ditulis ulang. Commit `593ed4e` membuat sitemap live; GSC dikirimi ulang 1 Des 2026 dan menampilkan **Sukses, 127 halaman ditemukan** (terkirim & terakhir dibaca 1 Des 2026).
 7. **Health check final 1 Des 2026: 0 masalah.** 5/5 URL inti `200`, **sitemap 127 URL**, **126/126 artikel sehat**, 42 gambar ber-alt, 29 tautan WA, 49 tautan blog, tanpa meta keywords. Laporan: `seo-reports/seo-check-20261201-0542.txt`.
 8. **Commit dan build selesai.** `593ed4e` (sitemap 127 URL + SEO-HEALTH) dan `04243be` (2 laporan 30 Nov); GitHub Pages build **#97 completed successfully**. Build #96 dibatalkan karena digantikan commit berikutnya. Pantau GSC 2–3 hari lagi untuk melihat apakah 90 entri *Di-crawl* turun dan tayangan naik dari 57.
+
+## Tindak lanjut 1 Desember 2026 — optimasi kata kunci
+
+1. **Analisis kata kunci selesai.** Sumber: 18 kueri GSC, Google Suggest, dan SERP langsung (20 hasil, `hl=id`, `gl=id`). Keyword utama: **`percetakan rawamangun 24 jam`** (varian `percetakan rawamangun jakarta timur`). Quick win: **`fotocopy dan print 24 jam jakarta timur`** — sudah muncul di GSC dengan posisi rata-rata **20**. Keyword konversi: **`cetak buku umroh jakarta timur`**. Pendukung: `scan a0 terdekat` (posisi GSC **1**), `cetak buku rawamangun`, `cetak spanduk rawamangun`, `jilid buku rawamangun`, dan `cetak kartu nama rawamangun`. Query brand `anagroup printing rawamangun` tetap dipegang `anagroup.id` + `print.anagroup.id`; `dicetaksaja.id` difokuskan pada layanan lokal generik.
+2. **Landing page diselaraskan.** Title, meta description (**144 karakter**), `og:*`, `twitter:*`, H1, dan lead kini memakai `Percetakan Rawamangun 24 Jam` serta `fotocopy dan print 24 jam Jakarta Timur`. Pertanyaan FAQ schema diubah menjadi "Apakah percetakan Rawamangun 24 jam melayani order lewat WhatsApp?". Internal link baru/diperbaiki mengarah ke artikel #30, artikel fotocopy `blog-post_950.html`, dan artikel buku umroh yang di-refresh 30 Nov.
+3. **3 artikel existing ditulis ulang — tanpa artikel baru:**
+   - `2026/11/percetakan-24-jam-jakarta-timur.html` → difokuskan ke `percetakan Rawamangun 24 jam`; duplikat badan artikel lama dihapus.
+   - `2026/11/blog-post_950.html` → difokuskan ke `fotocopy dan print 24 jam Jakarta Timur`; duplikat badan artikel lama dihapus.
+   - `2024/10/cetak-buku-umroh-panduan-manasik-haji.html` → difokuskan ke `cetak buku umroh Jakarta Timur`; marker `REFRESH-20261130` tetap dipertahankan.
+   
+   Ketiganya memakai marker `OPTIMIZE-20261201`, deskripsi penelusuran **143–150 karakter**, 4 FAQ, CTA `wa.me/6281213053872`, NAP lengkap, internal link HTTPS, dan hanya 4 harga final yang diizinkan. Tidak ada testimoni, rating, atau harga scan.
+4. **Verifikasi live 1 Des: 3/3 berhasil.** Judul berubah sesuai target, deskripsi 140–160 karakter, exact phrase hadir di badan artikel, CTA WA aktif, 0 `Rp250`, 0 klaim ulasan. Tema Blogger masih menyisipkan meta produk warisan (`itemprop='priceCurrency'`, `.gambar-produk`) di luar konten yang disimpan — itu bawaan template, bukan badan artikel, dan perlu dibersihkan terpisah bila ingin hilang dari HTML.
 
 ## Catatan penting
 
