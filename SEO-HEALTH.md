@@ -65,7 +65,20 @@ Batch 1 (6 artikel prioritas) selesai terbit dan terverifikasi live:
 
 Verifikasi live per URL (`verify-batch.py`): judul + deskripsi penelusuran cocok, marker ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final (Rp200/Rp12.000/Rp1.750/Rp35.000), FAQ 3–5, tanpa testimoni/rating. Draf sumber: `blog-drafts/refresh-20261203/` (+ `PUBLISH-META.json`). `lastmod` sitemap untuk 6 URL ini diperbarui ke **2026-12-03**; 121 URL lain tidak disentuh.
 
-Batch berikutnya: 21 artikel `DUPLICATE_BODY` dan sisa `NO_WA` / `OLD_OR_HTTP_LINK` / `REVIEW_CLAIM`.
+### Batch 2 — 6 artikel layanan lama
+
+| # | URL kanonik | Post ID | Masalah lama | Status |
+|---|---|---|---|---|
+| 7 | `/2014/08/jasa-print-murah-jakarta-24-jam.html` | `6927635286890032113` | link blogspot lama, tanpa WA/NAP | ✅ live |
+| 8 | `/2022/11/fotocopy-digital-murah-online.html` | `9042017327962782480` | tanpa WA, harga `Rp.` ambigu | ✅ live |
+| 9 | `/2022/11/cetak-kartu-nama-murah-online.html` | `1906822528708166025` | tanpa WA/NAP, harga tidak baku | ✅ live |
+| 10 | `/2022/11/jasa-jilid-hard-cover-murah-jilid-lux.html` | `7005155023386865596` | tanpa WA/NAP, klaim harga | ✅ live |
+| 11 | `/2022/11/promo-print-online-jakarta-timur-murah.html` | `5330469349075925221` | tanpa WA, judul typo | ✅ live |
+| 12 | `/2022/12/cetak-fomr-dan-buku-kertas-ncr.html` | `7733835529853847810` | tanpa WA/NAP, harga `Rp.` | ✅ live |
+
+Verifikasi live (`verify-batch2.py`): semua judul + deskripsi cocok, marker ada, WA + NAP ada, harga hanya dari daftar final, FAQ 4, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. `lastmod` 6 URL ini juga diperbarui ke **2026-12-03**.
+
+Batch berikutnya: 21 artikel `DUPLICATE_BODY` (mayoritas heading/paragraf berulang, bukan duplikasi antarhalaman) dan sisa `NO_WA` / `OLD_OR_HTTP_LINK`.
 
 ## Posisi di Google saat ini (penelusuran langsung)
 
