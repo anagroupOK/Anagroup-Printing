@@ -78,6 +78,10 @@ Verifikasi live per URL (`verify-batch.py`): judul + deskripsi penelusuran cocok
 
 Verifikasi live (`verify-batch2.py`): semua judul + deskripsi cocok, marker ada, WA + NAP ada, harga hanya dari daftar final, FAQ 4, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. `lastmod` 6 URL ini juga diperbarui ke **2026-12-03**.
 
+**Request indexing GSC:** 3 URL dikonfirmasi *Pengindeksan diminta* (`jasa-print-murah-jakarta-24-jam`, `fotocopy-digital-murah-online`, `cetak-kartu-nama-murah-online`). 3 URL lain — `jasa-jilid-hard-cover-murah-jilid-lux`, `promo-print-online-jakarta-timur-murah`, `cetak-fomr-dan-buku-kertas-ncr` — **tertunda karena kuota harian GSC terlampaui**; kirim ulang 4 Des 2026. Total request indexing kumulatif hari ini: **9 URL** (6 batch 1 + 3 batch 2).
+
+**Catatan insiden kecil (sudah beres):** 7 file draf batch 2 sempat ikut terunggah ke root repo sehingga live di `https://dicetaksaja.id/<nama-file>.html`. File sudah dihapus lewat commit `8ceb0bf`–`d753459`; ketiga URL contoh kini **404**, `sitemap.xml` tetap **127 URL**, dan draf hanya tersimpan lokal di `blog-drafts/refresh-20261203/`.
+
 Batch berikutnya: 21 artikel `DUPLICATE_BODY` (mayoritas heading/paragraf berulang, bukan duplikasi antarhalaman) dan sisa `NO_WA` / `OLD_OR_HTTP_LINK`.
 
 ## Posisi di Google saat ini (penelusuran langsung)
