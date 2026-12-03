@@ -48,6 +48,25 @@ Audit terakhir: **1 Desember 2026** · Property GSC: `sc-domain:dicetaksaja.id`
 8. **Indeksasi sudah baik.** `site:dicetaksaja.id` menampilkan landing + artikel blog (canonical HTTPS benar di semua 30 artikel target, `BlogPosting` aktif, `Product`/rating palsu tidak ada). `site:blog.dicetaksaja.id` kosong karena Google mengelola subdomain di bawah domain property — ini normal.
 9. **Pipeline 30 artikel sudah rampung.** Semua intro 80–120 kata, 4 FAQ, CTA WA, tautan internal HTTPS, dan deskripsi 140–160 karakter sudah terbit. Metadata lengkap (URL live, deskripsi, label) ada di `blog-drafts/PUBLISH-META.md`. Tidak ada harga di luar daftar final, rating, atau testimoni buatan.
 
+## Refresh artikel lama — 3 Desember 2026 (batch 1)
+
+Audit body live 126 artikel (`audit-live.py`) menemukan: `OLD_OR_HTTP_LINK` 8, `NO_WA` 52, `NO_MARKER` 68, `IMG_NO_ALT` 25, `NO_NAP` 40, `BAD_PRICE` 12, `DUPLICATE_BODY` 21, `REVIEW_CLAIM` 2. Fokus: **refresh artikel lama bermasalah**, bukan artikel baru. Marker batch: `REFRESH-20261203`.
+
+Batch 1 (6 artikel prioritas) selesai terbit dan terverifikasi live:
+
+| # | URL kanonik | Post ID | Masalah lama | Status |
+|---|---|---|---|---|
+| 1 | `/2023/03/jasa-tempat-fotocopy-murah-dan-cepat-24.html` | `3383672986581760743` | tanpa WA/NAP, tanpa marker | ✅ live |
+| 2 | `/2024/11/cetak-baju-kaos-sablon-dtf-dan-full.html` | `233262274314112589` | klaim review palsu | ✅ live |
+| 3 | `/2025/04/jasa-cetak-buku-menu-kulit-sintetis.html` | `2910137588517822895` | klaim review palsu | ✅ live |
+| 4 | `/2014/07/jasa-cetak-brosur-murah.html` | `2563605951130207285` | harga liar | ✅ live |
+| 5 | `/2013/07/kartu-nama-murah-harga-bersahabat.html` | `7611175811625498470` | domain lama + harga salah | ✅ live |
+| 6 | `/2025/01/cetak-buku-umroh-murah-buku-doa-panduan.html` | `3797906919827643510` | keyword konversi | ✅ live |
+
+Verifikasi live per URL (`verify-batch.py`): judul + deskripsi penelusuran cocok, marker ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final (Rp200/Rp12.000/Rp1.750/Rp35.000), FAQ 3–5, tanpa testimoni/rating. Draf sumber: `blog-drafts/refresh-20261203/` (+ `PUBLISH-META.json`). `lastmod` sitemap untuk 6 URL ini diperbarui ke **2026-12-03**; 121 URL lain tidak disentuh.
+
+Batch berikutnya: 21 artikel `DUPLICATE_BODY` dan sisa `NO_WA` / `OLD_OR_HTTP_LINK` / `REVIEW_CLAIM`.
+
 ## Posisi di Google saat ini (penelusuran langsung)
 
 - `"DicetakSaja" Rawamangun` → **landing page muncul sebagai hasil web organik pertama**. Blog articles juga tampil (Percetakan Rawamangun, Booklet, Spanduk, Fotocopy, Kartu Nama, dll.). Namun **AI Overview dan Local Pack masih menampilkan kompetitor** (Delisa, Prismacom, Nanda, dll.).
