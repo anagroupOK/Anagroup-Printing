@@ -84,6 +84,21 @@ Verifikasi live (`verify-batch2.py`): semua judul + deskripsi cocok, marker ada,
 
 Batch berikutnya: 21 artikel `DUPLICATE_BODY` (mayoritas heading/paragraf berulang, bukan duplikasi antarhalaman) dan sisa `NO_WA` / `OLD_OR_HTTP_LINK`.
 
+### Batch 3 — 6 artikel `DUPLICATE_BODY` prioritas (5 Desember 2026)
+
+Enam artikel dengan duplikasi badan paling parah diperbaiki dengan menyunting blok yang berulang saja (tanpa menulis ulang penuh, tanpa mengubah permalink/title kanonik). Duplikat H2 dan paragraf yang identik dihapus, CTA WA + NAP dirapikan di akhir, dan marker `REFRESH-20261205` ditambahkan.
+
+| # | URL kanonik | Post ID | Duplikat H2 dihapus | Status |
+|---|---|---|---|---|
+| 13 | `/2026/11/percetakan-rawamangun-jakarta-timur.html` | `3463604465016937531` | 6 | ✅ live |
+| 14 | `/2026/11/cetak-spanduk-rawamangun.html` | `1203384871651766010` | 8 | ✅ live |
+| 15 | `/2026/11/print-a3-rawamangun-mulai-rp1750-poster.html` | `2160959109225119358` | 6 | ✅ live |
+| 16 | `/2026/11/cetak-buku-yasin-rawamangun.html` | `655827355422567295` | 6 | ✅ live |
+| 17 | `/2026/11/cetak-brosur-rawamangun-untuk-promosi.html` | `823807106467719710` | 6 | ✅ live |
+| 18 | `/2026/11/cetak-kartu-member-pvc-rawamangun.html` | `4421894238083417847` | 6 | ✅ live |
+
+Verifikasi live (`verify-batch3.py`): **6/6 ALL_OK** — judul + deskripsi penelusuran cocok, marker `REFRESH-20261205` ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, tanpa paragraf/H2 duplikat, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. Deskripsi penelusuran 145–149 karakter. `lastmod` sitemap 6 URL ini diperbarui ke **2026-12-05** (12 URL lain tetap `2026-12-03`; total sitemap tetap 127 URL).
+
 ## Posisi di Google saat ini (penelusuran langsung)
 
 - `"DicetakSaja" Rawamangun` → **landing page muncul sebagai hasil web organik pertama**. Blog articles juga tampil (Percetakan Rawamangun, Booklet, Spanduk, Fotocopy, Kartu Nama, dll.). Namun **AI Overview dan Local Pack masih menampilkan kompetitor** (Delisa, Prismacom, Nanda, dll.).
@@ -209,7 +224,7 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 ## Tindak lanjut 5 Desember 2026
 
 1. **Request indexing batch 2 tuntas 6/6.** Tiga URL yang tertahan kuota dikirim ulang dan dikonfirmasi GSC "Pengindeksan diminta – URL telah ditambahkan ke antrean crawl prioritas": `jasa-jilid-hard-cover-murah-jilid-lux.html`, `promo-print-online-jakarta-timur-murah.html`, `cetak-fomr-dan-buku-kertas-ncr.html`.
-2. **Sisa pekerjaan refresh: batch 3.** 21 artikel `DUPLICATE_BODY` (heading/paragraf berulang di dalam satu halaman) menunggu perbaikan targeted tanpa mengubah permalink. Empat belas artikel `OLD_OR_HTTP_LINK`/`BAD_PRICE` sudah tuntas di batch 2.
+2. **Sisa pekerjaan refresh: batch 3.** Dari 21 artikel `DUPLICATE_BODY`, **6 artikel prioritas sudah tuntas** (lihat subbagian Batch 3 di atas). **15 artikel `DUPLICATE_BODY` tersisa** untuk sesi berikutnya, ditambah sisa `NO_WA`/`IMG_NO_ALT`/`NO_NAP`.
 3. **Evaluasi GSC dijadwalkan 7–8 Des 2026** (2–3 hari setelah crawl ulang): target *Di-crawl – saat ini tidak diindeks* turun dari 90, halaman terindeks naik dari 37, dan tayangan naik dari 59.
 
 ## Catatan penting
