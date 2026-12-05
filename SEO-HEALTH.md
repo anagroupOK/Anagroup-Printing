@@ -101,6 +101,30 @@ Verifikasi live (`verify-batch3.py`): **6/6 ALL_OK** — judul + deskripsi penel
 
 **Request indexing GSC:** **6/6 dikonfirmasi** "Pengindeksan diminta — URL telah ditambahkan ke antrean crawl prioritas" pada 5 Des 2026 (bersama 3 URL batch 2 yang tertunda, total 9 request hari ini — masih dalam batas kuota harian).
 
+### Batch 4 — 15 artikel `DUPLICATE_BODY` sisa (5 Desember 2026)
+
+Melanjutkan batch 3, 15 artikel `DUPLICATE_BODY` sisanya diperbaiki. Pola umum: seluruh isi halaman terduplikasi (H2/paragraf/daftar berulang dua kali). Salinan pertama dipertahankan, duplikat dihapus, alt gambar dilengkapi, WA + NAP dipastikan, marker `REFRESH-20261205` ditambahkan. Permalink kanonik dipertahankan (termasuk `blog-post_24/25/585/721/931`). Artikel banner HUT RI ditulis ulang jadi versi evergreen "Banner & Spanduk Rawamangun" tanpa mengubah permalink.
+
+| # | URL kanonik | Post ID | H2 duplikat dihapus | Status |
+|---|---|---|---|---|
+| 19 | `/2024/08/cetak-banner-dan-spanduk-hut-ri-ke-79.html` | `4414761714178550664` | 1 (tulis ulang) | ✅ live |
+| 20 | `/2026/11/blog-post_24.html` (Nota NCR) | `1199575297102777250` | 6 | ✅ live |
+| 21 | `/2026/11/blog-post_25.html` (Amplop) | `485719727045941118` | 6 | ✅ live |
+| 22 | `/2026/11/blog-post_585.html` (Kartu Nama) | `581815087471399255` | 6 | ✅ live |
+| 23 | `/2026/11/blog-post_721.html` (Map Folder) | `2942007387541450525` | 7 | ✅ live |
+| 24 | `/2026/11/blog-post_931.html` (Undangan) | `4501680754576735992` | 6 | ✅ live |
+| 25 | `/2026/11/cetak-booklet-rawamangun-company.html` | `3330710496530779736` | 6 | ✅ live |
+| 26 | `/2026/11/cetak-flyer-promosi-rawamangun-cepat.html` | `8801998921567917114` | 6 | ✅ live |
+| 27 | `/2026/11/cetak-id-card-rawamangun.html` | `6334436694946709861` | 7 | ✅ live |
+| 28 | `/2026/11/cetak-kop-surat-rawamangun-identitas.html` | `7608591244722367677` | 6 | ✅ live |
+| 29 | `/2026/11/cetak-lanyard-rawamangun-paket-id-card.html` | `7564409517156509631` | 6 | ✅ live |
+| 30 | `/2026/11/cetak-paperbag-rawamangun.html` | `5727312168332068615` | 7 | ✅ live |
+| 31 | `/2026/11/cetak-poster-a3-rawamangun-untuk-event.html` | `5330042747731907630` | 6 | ✅ live |
+| 32 | `/2026/11/cutting-sticker-rawamangun.html` | `563202396725291131` | 7 | ✅ live |
+| 33 | `/2026/11/print-dokumen-online-rawamangun-kirim.html` | `5274041227216020752` | 6 | ✅ live |
+
+Verifikasi live (`verify-batch4.py`): **15/15 ALL_OK** — judul + deskripsi cocok, marker ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, intro 80–120 kata, tanpa H2/paragraf duplikat, tanpa `http://`/domain lama/blogspot, semua gambar ber-alt, tanpa testimoni/rating. Deskripsi penelusuran 140–150 karakter. `lastmod` sitemap 15 URL ini → **2026-12-05** (total kini **21 URL** bertanggal 5 Des).
+
 ## Posisi di Google saat ini (penelusuran langsung)
 
 - `"DicetakSaja" Rawamangun` → **landing page muncul sebagai hasil web organik pertama**. Blog articles juga tampil (Percetakan Rawamangun, Booklet, Spanduk, Fotocopy, Kartu Nama, dll.). Namun **AI Overview dan Local Pack masih menampilkan kompetitor** (Delisa, Prismacom, Nanda, dll.).
@@ -226,7 +250,7 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 ## Tindak lanjut 5 Desember 2026
 
 1. **Request indexing batch 2 tuntas 6/6.** Tiga URL yang tertahan kuota dikirim ulang dan dikonfirmasi GSC "Pengindeksan diminta – URL telah ditambahkan ke antrean crawl prioritas": `jasa-jilid-hard-cover-murah-jilid-lux.html`, `promo-print-online-jakarta-timur-murah.html`, `cetak-fomr-dan-buku-kertas-ncr.html`.
-2. **Sisa pekerjaan refresh: batch 3.** Dari 21 artikel `DUPLICATE_BODY`, **6 artikel prioritas sudah tuntas** (lihat subbagian Batch 3 di atas). **15 artikel `DUPLICATE_BODY` tersisa** untuk sesi berikutnya, ditambah sisa `NO_WA`/`IMG_NO_ALT`/`NO_NAP`.
+2. **Sisa pekerjaan refresh: batch 3 & 4 selesai.** Semua **21 artikel `DUPLICATE_BODY` tuntas** (6 artikel batch 3 + 15 artikel batch 4, lihat subbagian Batch 3 & Batch 4 di atas). Sisa pekerjaan: `NO_WA`/`IMG_NO_ALT`/`NO_NAP` pada artikel yang belum disentuh batch mana pun.
 3. **Evaluasi GSC dijadwalkan 7–8 Des 2026** (2–3 hari setelah crawl ulang): target *Di-crawl – saat ini tidak diindeks* turun dari 90, halaman terindeks naik dari 37, dan tayangan naik dari 59.
 
 ## Catatan penting
