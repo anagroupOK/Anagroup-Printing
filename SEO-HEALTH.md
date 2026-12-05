@@ -123,7 +123,7 @@ Melanjutkan batch 3, 15 artikel `DUPLICATE_BODY` sisanya diperbaiki. Pola umum: 
 | 32 | `/2026/11/cutting-sticker-rawamangun.html` | `563202396725291131` | 7 | ✅ live |
 | 33 | `/2026/11/print-dokumen-online-rawamangun-kirim.html` | `5274041227216020752` | 6 | ✅ live |
 
-Verifikasi live (`verify-batch4.py`): **15/15 ALL_OK** — judul + deskripsi cocok, marker ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, intro 80–120 kata, tanpa H2/paragraf duplikat, tanpa `http://`/domain lama/blogspot, semua gambar ber-alt, tanpa testimoni/rating. Deskripsi penelusuran 140–150 karakter. `lastmod` sitemap 15 URL ini → **2026-12-05** (total kini **21 URL** bertanggal 5 Des).
+Verifikasi live (`verify-batch4.py`): **15/15 ALL_OK** — judul + deskripsi cocok, marker ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, intro 80–120 kata, tanpa H2/paragraf duplikat, tanpa `http://`/domain lama/blogspot, semua gambar ber-alt, tanpa testimoni/rating. Deskripsi penelusuran 140–150 karakter. `lastmod` sitemap 15 URL ini → **2026-12-05** (total kini **21 URL** bertanggal 5 Des). Sitemap live terverifikasi: **127 URL, 21 `lastmod` 2026-12-05**. Commit `076cc31` (15 artikel + sitemap + catatan batch 4) terverifikasi di `main`.
 
 ## Posisi di Google saat ini (penelusuran langsung)
 
@@ -250,8 +250,9 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 ## Tindak lanjut 5 Desember 2026
 
 1. **Request indexing batch 2 tuntas 6/6.** Tiga URL yang tertahan kuota dikirim ulang dan dikonfirmasi GSC "Pengindeksan diminta – URL telah ditambahkan ke antrean crawl prioritas": `jasa-jilid-hard-cover-murah-jilid-lux.html`, `promo-print-online-jakarta-timur-murah.html`, `cetak-fomr-dan-buku-kertas-ncr.html`.
-2. **Sisa pekerjaan refresh: batch 3 & 4 selesai.** Semua **21 artikel `DUPLICATE_BODY` tuntas** (6 artikel batch 3 + 15 artikel batch 4, lihat subbagian Batch 3 & Batch 4 di atas). Sisa pekerjaan: `NO_WA`/`IMG_NO_ALT`/`NO_NAP` pada artikel yang belum disentuh batch mana pun.
-3. **Evaluasi GSC dijadwalkan 7–8 Des 2026** (2–3 hari setelah crawl ulang): target *Di-crawl – saat ini tidak diindeks* turun dari 90, halaman terindeks naik dari 37, dan tayangan naik dari 59.
+2. **Request indexing batch 4 dijadwalkan 6–7 Des 2026.** 15 URL kanonik berubah; kuota GSC 5 Des sudah terpakai 9 request (3 batch 2 tertunda + 6 batch 3). Pengiriman dibagi **10 URL pada 6 Des** dan **5 URL pada 7 Des** agar tidak kena kuota harian. Hanya 15 URL batch 4 ini yang diminta; URL batch 1–3 tidak diulang.
+3. **Sisa pekerjaan refresh: batch 3 & 4 selesai.** Semua **21 artikel `DUPLICATE_BODY` tuntas** (6 artikel batch 3 + 15 artikel batch 4, lihat subbagian Batch 3 & Batch 4 di atas). Sisa pekerjaan: `NO_WA`/`IMG_NO_ALT`/`NO_NAP` pada artikel yang belum disentuh batch mana pun.
+4. **Evaluasi GSC dijadwalkan 7–8 Des 2026** (2–3 hari setelah crawl ulang): target *Di-crawl – saat ini tidak diindeks* turun dari 90, halaman terindeks naik dari 37, dan tayangan naik dari 59.
 
 ## Catatan penting
 
