@@ -78,7 +78,7 @@ Verifikasi live per URL (`verify-batch.py`): judul + deskripsi penelusuran cocok
 
 Verifikasi live (`verify-batch2.py`): semua judul + deskripsi cocok, marker ada, WA + NAP ada, harga hanya dari daftar final, FAQ 4, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. `lastmod` 6 URL ini juga diperbarui ke **2026-12-03**.
 
-**Request indexing GSC:** 3 URL dikonfirmasi *Pengindeksan diminta* (`jasa-print-murah-jakarta-24-jam`, `fotocopy-digital-murah-online`, `cetak-kartu-nama-murah-online`). 3 URL lain — `jasa-jilid-hard-cover-murah-jilid-lux`, `promo-print-online-jakarta-timur-murah`, `cetak-fomr-dan-buku-kertas-ncr` — **tertunda karena kuota harian GSC terlampaui**; kirim ulang 4 Des 2026. Total request indexing kumulatif hari ini: **9 URL** (6 batch 1 + 3 batch 2).
+**Request indexing GSC:** 3 URL dikonfirmasi *Pengindeksan diminta* pada 3 Des (`jasa-print-murah-jakarta-24-jam`, `fotocopy-digital-murah-online`, `cetak-kartu-nama-murah-online`). 3 URL lain — `jasa-jilid-hard-cover-murah-jilid-lux`, `promo-print-online-jakarta-timur-murah`, `cetak-fomr-dan-buku-kertas-ncr` — sempat **tertunda karena kuota harian GSC terlampaui**, lalu **berhasil dikirim ulang 5 Des 2026** dan dikonfirmasi masuk antrean crawl prioritas. Status batch 2: **6/6 URL sudah diminta indexing**.
 
 **Catatan insiden kecil (sudah beres):** 7 file draf batch 2 sempat ikut terunggah ke root repo sehingga live di `https://dicetaksaja.id/<nama-file>.html`. File sudah dihapus lewat commit `8ceb0bf`–`d753459`; ketiga URL contoh kini **404**, `sitemap.xml` tetap **127 URL**, dan draf hanya tersimpan lokal di `blog-drafts/refresh-20261203/`.
 
@@ -205,6 +205,12 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 5. **Request indexing GSC: 3/3 berhasil.** Ketiga URL kanonik yang diubah mendapat status *Pengindeksan diminta*. Total kumulatif menjadi **37 URL** (34 sebelumnya + 3 hari ini); 34 URL lama tidak diulang. Data coverage/performa GSC masih lag, jadi evaluasi dilakukan 2–3 hari lagi.
 6. **Tema Blogger dibersihkan dari markup warisan.** Blok meta `keywords`, `schemaMarkupProduk` (`Product` + `AggregateRating` + `Review`), dan `schemaMarkupOffers` (`Offer`) beserta 2 pemanggilnya dihapus lewat editor XML Blogger; cadangan lokal `blogger-theme-fixed.xml` ikut dibersihkan. Verifikasi live: `0 name='keywords'`, `0 schema.org/Product`, `0 schema.org/Offer`, `0 aggregateRating`, `0 review`, `0 itemprop='priceCurrency'`. BreadcrumbList dan JSON-LD `BlogPosting` tetap ada.
 7. **Health check terakhir 1 Des 06.44 WIB: 0 masalah.** 5/5 URL inti `200`, sitemap 127 URL, 126/126 artikel sehat, 42 gambar ber-alt, 29 tautan WA, 51 tautan blog, tanpa meta keywords di landing. Laporan: `seo-reports/seo-check-20261201-0651.txt`.
+
+## Tindak lanjut 5 Desember 2026
+
+1. **Request indexing batch 2 tuntas 6/6.** Tiga URL yang tertahan kuota dikirim ulang dan dikonfirmasi GSC "Pengindeksan diminta – URL telah ditambahkan ke antrean crawl prioritas": `jasa-jilid-hard-cover-murah-jilid-lux.html`, `promo-print-online-jakarta-timur-murah.html`, `cetak-fomr-dan-buku-kertas-ncr.html`.
+2. **Sisa pekerjaan refresh: batch 3.** 21 artikel `DUPLICATE_BODY` (heading/paragraf berulang di dalam satu halaman) menunggu perbaikan targeted tanpa mengubah permalink. Empat belas artikel `OLD_OR_HTTP_LINK`/`BAD_PRICE` sudah tuntas di batch 2.
+3. **Evaluasi GSC dijadwalkan 7–8 Des 2026** (2–3 hari setelah crawl ulang): target *Di-crawl – saat ini tidak diindeks* turun dari 90, halaman terindeks naik dari 37, dan tayangan naik dari 59.
 
 ## Catatan penting
 
