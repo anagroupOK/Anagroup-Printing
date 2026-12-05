@@ -97,7 +97,9 @@ Enam artikel dengan duplikasi badan paling parah diperbaiki dengan menyunting bl
 | 17 | `/2026/11/cetak-brosur-rawamangun-untuk-promosi.html` | `823807106467719710` | 6 | ✅ live |
 | 18 | `/2026/11/cetak-kartu-member-pvc-rawamangun.html` | `4421894238083417847` | 6 | ✅ live |
 
-Verifikasi live (`verify-batch3.py`): **6/6 ALL_OK** — judul + deskripsi penelusuran cocok, marker `REFRESH-20261205` ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, tanpa paragraf/H2 duplikat, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. Deskripsi penelusuran 145–149 karakter. `lastmod` sitemap 6 URL ini diperbarui ke **2026-12-05** (12 URL lain tetap `2026-12-03`; total sitemap tetap 127 URL).
+Verifikasi live (`verify-batch3.py`): **6/6 ALL_OK** — judul + deskripsi penelusuran cocok, marker `REFRESH-20261205` ada, `wa.me/6281213053872` ada, NAP ada, harga hanya dari daftar final, FAQ 3–5, tanpa paragraf/H2 duplikat, tanpa tautan `http://`/domain lama, tanpa testimoni/rating. Deskripsi penelusuran 145–149 karakter. `lastmod` sitemap 6 URL ini diperbarui ke **2026-12-05** (12 URL lain tetap `2026-12-03`; total sitemap tetap 127 URL). Sitemap live terverifikasi: **6 `lastmod` 2026-12-05**, commit `bba1431`.
+
+**Request indexing GSC:** **6/6 dikonfirmasi** "Pengindeksan diminta — URL telah ditambahkan ke antrean crawl prioritas" pada 5 Des 2026 (bersama 3 URL batch 2 yang tertunda, total 9 request hari ini — masih dalam batas kuota harian).
 
 ## Posisi di Google saat ini (penelusuran langsung)
 
