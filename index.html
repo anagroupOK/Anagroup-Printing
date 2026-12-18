@@ -29,6 +29,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=seo17">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GXHEK1R7BG"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GXHEK1R7BG', { anonymize_ip: true });
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -763,5 +770,19 @@
   <a class="float-wa" href="https://wa.me/6281213053872?text=Halo%20DicetakSaja%2C%20saya%20mau%20tanya%20harga%20cetak" target="_blank" rel="noopener" aria-label="Chat WA via WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg><span>Chat WA</span></a>
 
   <script src="script.js"></script>
+  <script>
+  (function () {
+    document.addEventListener('click', function (e) {
+      var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+      if (!a) return;
+      var label = (a.textContent || a.getAttribute('aria-label') || 'WA').trim().replace(/\s+/g, ' ').slice(0, 80);
+      gtag('event', 'wa_click', {
+        link_url: a.href,
+        link_text: label,
+        page_path: location.pathname + location.search
+      });
+    }, false);
+  })();
+  </script>
 </body>
 </html>
