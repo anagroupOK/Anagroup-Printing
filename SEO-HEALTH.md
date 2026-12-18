@@ -261,6 +261,13 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 3. **GSC monitor lanjutan 20–22 Des 2026.** Target: *Di-crawl – saat ini tidak diindeks* turun dari 100, halaman terindeks naik dari 20, tayangan menembus >209, CTR >0,5%. Perlu juga cek alasan *Ditemukan – saat ini tidak diindeks* (47) dan duplikat tanpa kanonis (22) setelah crawl selesai.
 4. **Sisa pekerjaan konten:** artikel dengan `NO_WA`/`NO_NAP`/`IMG_NO_ALT` yang belum tersentuh batch 1–4 (dari audit awal: 52/40/25 artikel sebelum refresh; 21 artikel `DUPLICATE_BODY` sudah tuntas semua). Prioritaskan yang punya potensi klik lokal (`percetakan rawamangun 24 jam`, `jilid buku rawamangun`, `fotocopy dan print 24 jam jakarta timur`).
 
+
+## Tindak lanjut 18 Desember 2026
+
+1. **Bacaan GSC sementara 18 Des** (data 19 Nov–16 Des, diperbarui ~3,5 jam lalu): klik **1**, tayangan **212** (+3 dari 209), CTR **0,5%**, posisi rata-rata **19,6**. Penyusunan indeks masih **20 halaman terindeks / 310 tidak diindeks** dengan 8 alasan identik (Di-crawl 100, Ditemukan 47, kanonis tepat 79, pengalihan 36, duplikat tanpa kanonis 22, error pengalihan 14, robots.txt 7, 404 5). Artinya 15 request indexing tanggal 17 Des belum masuk ke data; evaluasi penentu tetap **20–22 Des**.
+2. **GA4 + event wa_click aktif di landing dan blog.** Properti yang sudah ada, dicetaksaja.blogspot.com - GA4 (ID G-GXHEK1R7BG), dipakai supaya data landing + blog gabung. Landing: commit c0d0b42, Pages build #152 sukses; verifikasi live: tag G-GXHEK1R7BG ada, 29 tautan WA, klik WA memicu wa_click dengan parameter link_url, link_text, page_path. Blogger: template disimpan dengan listener sama; verifikasi live klik WA juga memicu wa_click. Event akan ditandai sebagai **peristiwa utama** setelah muncul di Admin → Peristiwa.
+3. **Target bertahap (estimasi, belum dikalibrasi omset):** 30 hari → 40–60 halaman terindeks, 500–800 tayangan, 10–20 klik, 4–6 chat WA, 1–2 order; 90 hari → 80–100 terindeks, 2.000–4.000 tayangan, 60–120 klik, 15–30 chat, 5–10 order; 6 bulan → 100+ terindeks, 6.000–10.000 tayangan, 200–300 klik, 50–80 chat, 15–25 order. Asumsi konversi: 20% klik → chat WA, 30% chat → order. Baseline chat/order/nilai order dari pemilik masih dibutuhkan untuk target rupiah.
+
 ## Catatan penting
 
 - Harga final yang boleh disebut eksplisit: fotocopy A4 `Rp200/lembar`, buku umroh `Rp12.000`, Print Digital A3+ `Rp1.750`, kartu nama `Rp35.000`. Layanan lain: "mulai dari / konfirmasi WA".
