@@ -272,7 +272,9 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
    - `2013/07/jasa-yang-kami-tawarkan.html`
 2. **Request indexing 6 URL kanonik batch 5 berhasil 21 Des 2026.** GSC mengonfirmasi "Pengindeksan diminta — URL telah ditambahkan ke antrean crawl prioritas" untuk keenam URL di atas. Total request indexing kumulatif: **58 URL** (52 sebelumnya + 6 hari ini). URL lama tidak diulang dan kuota harian tidak terlampaui.
 3. **Sitemap diperbarui untuk 6 URL yang benar-benar diubah.** `sitemap.xml` tetap **127 URL**; keenam `lastmod` menjadi `2026-12-21`. Draf batch 5 hanya tersimpan lokal di folder `blog-drafts/refresh-20261221/` dan tidak di-upload ke repo yang live.
-4. **Masih menunggu evaluasi 22 Des 2026.** Bandingkan indeks 20, *Di-crawl – belum diindeks* 100, tayangan 217, CTR 0,5%, dan posisi 22,5. Jangan mengulang request indexing 58 URL lama.
+4. **Commit & build selesai.** `2b9c446` (sitemap + `SEO-HEALTH.md`); GitHub Pages build **#154 completed successfully**. Verifikasi sitemap live: **127 URL**, 6 URL batch 5 ber-`lastmod 2026-12-21`, total 6 entri tanggal tersebut.
+5. **GA4: `wa_click` kini peristiwa utama.** Admin → Peristiwa → tab *Peristiwa terbaru*, bintang `wa_click` diaktifkan dan dikonfirmasi "wa_click kini telah diaktifkan sebagai peristiwa utama". Tab *Peristiwa utama* kini menampilkan `kontak`, `purchase`, dan `wa_click`. Ringkasan 7 hari terakhir: 12 pengguna aktif, 19 tampilan, 53 peristiwa.
+6. **Masih menunggu evaluasi 22 Des 2026.** Bandingkan indeks 20, *Di-crawl – belum diindeks* 100, tayangan 217, CTR 0,5%, dan posisi 22,5. Jangan mengulang request indexing 58 URL lama.
 
 ## Catatan penting
 
