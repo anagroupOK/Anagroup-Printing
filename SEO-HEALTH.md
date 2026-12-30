@@ -294,4 +294,4 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
    - `2024/08/cetak-continius-form-jakarta-timur.html`
    - `2015/09/jasa-cetak-buku-menu-restoran-murah.html`
 3. **Sitemap diperbarui untuk 6 URL yang benar-benar diubah.** `sitemap.xml` tetap **127 URL**; keenam `lastmod` menjadi `2026-12-30`. Draf batch 6 hanya tersimpan lokal di folder `blog-drafts/refresh-20261230/` dan tidak di-upload ke repo yang live.
-4. **Request indexing batch 6:** 6 URL kanonik di atas (belum dikirim; hanya URL yang benar-benar diubah, kuota harian GSC dibatasi ~10/hari). Total kumulatif setelah dikirim nanti: **64 URL**; 58 URL lama tidak diulang.
+4. **Request indexing batch 6 sudah dikirim (30 Des 2026):** ke-6 URL kanonik di atas, masing-masing mendapat konfirmasi GSC *"URL telah ditambahkan ke antrean crawl prioritas"*. Hanya URL yang benar-benar diubah; total kumulatif **64 URL**; 58 URL lama tidak diulang. Commit `b3912b4`, Pages build `#156 completed successfully`, `sitemap.xml` live 127 URL dengan 6 `lastmod 2026-12-30`.
