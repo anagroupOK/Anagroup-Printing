@@ -281,3 +281,17 @@ Jadwal yang disarankan: **cek setiap hari setelah publish artikel**, plus cek GS
 - Harga final yang boleh disebut eksplisit: fotocopy A4 `Rp200/lembar`, buku umroh `Rp12.000`, Print Digital A3+ `Rp1.750`, kartu nama `Rp35.000`. Layanan lain: "mulai dari / konfirmasi WA".
 - Dilarang memasang testimoni, rating, atau klaim tanpa izin dan bukti.
 - `http://` dan `www` saat ini menyajikan konten identik dengan canonical ke `https://dicetaksaja.id/` (aman, tapi redirect 301 lebih ideal jika bisa diatur di DNS/hosting).
+
+
+## Tindak lanjut 30 Desember 2026
+
+1. **Evaluasi GSC (dicek 30 Des 2026; data Pengindeksan terakhir diperbarui 25/12/26, sitemap terbaca 25/12/26).** Terindeks **20** (tetap), tidak diindeks **315** (dulu 310). Alasan: *Di-crawl – saat ini tidak diindeks* **111** (naik dari 100), *Ditemukan – saat ini tidak diindeks* 42 (turun dari 47), alternatif kanonis tepat 78, pengalihan 36, duplikat tanpa kanonis 22, kesalahan pengalihan 14, diblokir robots.txt 7, 404 sebanyak 5. Performa Penelusuran (19 Nov–27 Des): klik **1**, tayangan **233** (dulu 217 pada cek 20 Des), CTR **0,4%**, posisi rata-rata **24,9** (dulu 22,5). Kueri teratas masih tanpa klik: `scan` (6), `dicetak` (4), `scan online`/`cetak buku agenda`/`percetakan 24 jam` (3). Kesimpulan: indeks belum naik dan *Di-crawl* masih naik; tayangan naik tipis tanpa klik. Fokus berikutnya tetap refresh konten + perkuat internal link, bukan mengulang request indexing 58 URL lama.
+2. **Refresh 6 artikel lama batch 6 selesai dan terverifikasi live.** Marker `REFRESH-20261230`, intro 87–94 kata, 7 H2 unik, 5 FAQ, deskripsi penelusuran **141–149 karakter**, CTA `wa.me/6281213053872`, NAP lengkap, internal link HTTPS, tanpa `Rp250`, testimoni, rating, atau `http://`. Verifikasi per `post-body`: **6/6 ALL_OK**:
+   - `2014/07/jasa-cetak-undangan-pernikahan-mewah.html`
+   - `2015/09/jasa-cetak-buku-yasin-murah-jakarta.html`
+   - `2018/11/fotocopy-murah-jakarta-online-24-jam.html`
+   - `2022/11/tempat-fotocopy-warna-murah-di-jakarta.html`
+   - `2024/08/cetak-continius-form-jakarta-timur.html`
+   - `2015/09/jasa-cetak-buku-menu-restoran-murah.html`
+3. **Sitemap diperbarui untuk 6 URL yang benar-benar diubah.** `sitemap.xml` tetap **127 URL**; keenam `lastmod` menjadi `2026-12-30`. Draf batch 6 hanya tersimpan lokal di folder `blog-drafts/refresh-20261230/` dan tidak di-upload ke repo yang live.
+4. **Request indexing batch 6:** 6 URL kanonik di atas (belum dikirim; hanya URL yang benar-benar diubah, kuota harian GSC dibatasi ~10/hari). Total kumulatif setelah dikirim nanti: **64 URL**; 58 URL lama tidak diulang.
